@@ -63,7 +63,60 @@ export const DVM_PROGRAMMES = [
   "DIPLOMA TEKNOLOGI PEMBINAAN",
 ];
 
-export const ACADEMIC_WEEKS = Array.from({ length: 17 }, (_, i) => ({
-  code: `M${i + 1}`,
-  label: `Minggu ${i + 1}`,
-}));
+export const ACADEMIC_WEEKS = [
+  ...Array.from({ length: 20 }, (_, i) => ({
+    code: `M${i + 1}`,
+    label: `Minggu ${i + 1}`,
+  })),
+  { code: "MINGGU PERSEDIAAN", label: "Minggu Persediaan" },
+  { code: "PB KHAS", label: "Pentaksiran Berterusan Khas" },
+  { code: "PA", label: "Pentaksiran Akhir" },
+];
+
+export const SVM_HARI_OPTIONS = [
+  "Ahad",
+  "Isnin",
+  "Selasa",
+  "Rabu",
+  "Khamis",
+  "Jumaat",
+];
+
+export const SVM_TAHUN_SEMESTER_OPTIONS = [
+  "1SVM - SEMESTER 1",
+  "1SVM - SEMESTER 2",
+  "2SVM - SEMESTER 3",
+  "2SVM - SEMESTER 4",
+  "4JER",
+  "5JER",
+  "SKM",
+  "TIDAK BERKENAAN",
+];
+
+export const SVM_PROGRAM_LIST = [
+  "TEKNOLOGI ELEKTRIK",
+  "TEKNOLOGI ELEKTRONIK",
+  "TEKNOLOGI PEMESINAN INDUSTRI",
+  "TEKNOLOGI AUTOMOTIF",
+  "TEKNOLOGI KIMPALAN",
+  "TEKNOLOGI PENYEJUKAN DAN PENYAMANAN UDARA",
+  "TEKNOLOGI PEMBINAAN",
+  "PENGURUSAN PERNIAGAAN",
+  "SISTEM PENGURUSAN PANGKALAN DATA & APLIKASI WEB",
+  "SAINS DAN MATEMATIK",
+  "TERAS UMUM",
+  "KEMANUSIAAN",
+  "BAHASA",
+  "TIADA PDPC",
+];
+
+export const SVM_ASSESSMENT_OPTIONS = [
+  "Ujian / Peperiksaan",
+  "Amali / Eksperimen",
+  "Latihan / Kerja Rumah",
+  "Lembaran Kerja",
+  "Pemerhatian",
+  "Kuiz",
+  "Lisan",
+  "Lain-lain",
+] as const;
