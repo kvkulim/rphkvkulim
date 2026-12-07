@@ -106,37 +106,95 @@ export default function PanduanPage() {
           </ol>
         </div>
       ) : (
-        <div className="card-institutional p-6 sm:p-8 space-y-6">
-          <div className="flex items-center gap-3 border-b border-slate-200 pb-4">
-            <BookOpen className="w-6 h-6 text-sky-600" />
-            <h2 className="text-xl font-extrabold text-kv-navy">
-              Tatacara Penyediaan RPH SVM (Google Classroom DELIMa)
-            </h2>
+        <div className="space-y-6">
+          {/* Kaedah A: Ada DELIMa */}
+          <div className="card-institutional p-6 sm:p-8 space-y-5">
+            <div className="flex items-center gap-3 border-b border-slate-200 pb-4">
+              <BookOpen className="w-6 h-6 text-sky-600" />
+              <h2 className="text-xl font-extrabold text-kv-navy">
+                Kaedah A: Pensyarah SVM Ada Akaun DELIMa (Google Classroom)
+              </h2>
+            </div>
+
+            <ol className="space-y-3 text-sm text-slate-700 list-decimal pl-5">
+              <li>
+                <strong>Log Masuk ID DELIMa:</strong> Gunakan akaun rasmi Google
+                DELIMa (<code>@moe-dl.edu.my</code>) untuk mengakses Google
+                Classroom Unit RPH KV Kulim.
+              </li>
+              <li>
+                <strong>Pilih Tugasan Minggu Semasa:</strong> Buka kelas semakan
+                mengikut penyelia PP1 masing-masing dan pilih tugasan minggu
+                semasa (cth: Minggu 1 – Minggu 20).
+              </li>
+              <li>
+                <strong>Muat Naik &amp; Tekan &ldquo;Turn In&rdquo;:</strong>{" "}
+                Lampirkan RPH SVM anda dan pastikan anda menekan butang{" "}
+                <em>Turn In</em> sebelum tarikh akhir mingguan.
+              </li>
+            </ol>
           </div>
 
-          <ol className="space-y-4 text-sm text-slate-700 list-decimal pl-5">
-            <li>
-              <strong>Log Masuk ID DELIMa:</strong> Gunakan akaun rasmi Google
-              DELIMa (<code>@moe-dl.edu.my</code>) untuk mengakses Google
-              Classroom Unit RPH KV Kulim.
-            </li>
-            <li>
-              <strong>Pilih Tugasan Minggu Semasa:</strong> Buka kelas semakan
-              mengikut penyelia PP1 masing-masing dan pilih tugasan minggu
-              semasa (cth: Minggu 1 – Minggu 17).
-            </li>
-            <li>
-              <strong>Muat Naik &amp; Tekan &ldquo;Turn In&rdquo;:</strong>{" "}
-              Lampirkan RPH SVM anda dan pastikan anda menekan butang{" "}
-              <em>Turn In</em> sebelum tarikh akhir mingguan.
-            </li>
-            <li>
-              <strong>Rekod di Portal (Opsyenal):</strong> Anda juga boleh
-              merekodkan status penghantaran di tab SVM halaman{" "}
-              <strong>Hantar &amp; Jana RPH</strong> untuk rujukan pantas
-              Penyelia PP1.
-            </li>
-          </ol>
+          {/* Kaedah B: Tiada DELIMa */}
+          <div className="card-institutional p-6 sm:p-8 space-y-5 border-t-4 border-t-sky-600">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+              <div>
+                <span className="inline-block px-2.5 py-0.5 rounded-md bg-sky-100 text-sky-800 text-[11px] font-bold mb-1">
+                  KHAS UNTUK TIADA AKAUN DELIMA
+                </span>
+                <h2 className="text-xl font-extrabold text-kv-navy">
+                  Kaedah B: Pensyarah SVM Tiada Akaun DELIMa (Jana 1 PDF + Google Drive)
+                </h2>
+              </div>
+              <a
+                href={PORTAL_LINKS.dvmDriveFolder}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shrink-0 self-start"
+              >
+                Folder Google Drive <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+
+            <ol className="space-y-3.5 text-sm text-slate-700 list-decimal pl-5">
+              <li>
+                <strong>Buka Halaman Hantar &amp; Jana RPH:</strong> Pilih tab{" "}
+                <strong>Aliran SVM</strong> dan pastikan mod{" "}
+                <strong>&ldquo;Tiada Akaun DELIMa (Jana 1 PDF + Drive)&rdquo;</strong>{" "}
+                dipilih.
+              </li>
+              <li>
+                <strong>Pilih Nama &amp; Minggu:</strong> Pilih nama anda
+                daripada senarai rasmi (nama <strong>Penyelia PP1</strong> akan
+                dipadankan automatik) dan pilih <strong>Minggu Akademik</strong>.
+              </li>
+              <li>
+                <strong>Isi Slot Hari &amp; Subjek Pertama:</strong> Lengkapkan
+                maklumat <em>Tarikh, Hari, Masa, Kehadiran, Tahun/Semester,
+                Program, Kod/Nama Kursus, Tajuk, Standard Kandungan, Standard
+                Pembelajaran, Bahan Sumber, Aktiviti, Refleksi</em> dan tandakan
+                kotak <em>Pentaksiran &amp; Penilaian</em>.
+              </li>
+              <li>
+                <strong>Tambah Semua Hari Mengajar &amp; Subjek:</strong> Klik
+                butang <strong>&ldquo;+ Tambah Hari / Subjek&rdquo;</strong> (atau{" "}
+                <strong>&ldquo;Salin Slot&rdquo;</strong>) untuk memasukkan
+                kesemua hari dan mata pelajaran yang diajar pada minggu tersebut.
+              </li>
+              <li>
+                <strong>Jana 1 Fail PDF Gabungan:</strong> Klik{" "}
+                <strong>&ldquo;Jana 1 Fail PDF&rdquo;</strong>. Portal akan
+                menggabungkan kesemua hari dan subjek menjadi{" "}
+                <strong>1 fail PDF sahaja</strong> (<code>RPH_SVM_M12_NAMA.pdf</code>).
+              </li>
+              <li>
+                <strong>Muat Naik ke Google Drive:</strong> Klik butang{" "}
+                <strong>&ldquo;Upload PDF ke Google Drive&rdquo;</strong> dan
+                muat naik fail PDF gabungan tersebut ke dalam folder Google Drive
+                rasmi KV Kulim (folder yang sama seperti pensyarah DVM).
+              </li>
+            </ol>
+          </div>
         </div>
       )}
 
@@ -171,9 +229,11 @@ export default function PanduanPage() {
               rasmi di halaman <em>Organisasi &amp; PP1</em>.
             </p>
             <p>
-              <strong>Bolehkah RPH DVM dijana terus di portal ini?</strong> Ya,
-              halaman <em>Hantar &amp; Jana RPH</em> menyediakan penjana PDF
-              BKT-03-03a terbina.
+              <strong>Bagaimana jika pensyarah SVM tiada akaun DELIMa?</strong>{" "}
+              Gunakan mod <em>Tiada Akaun DELIMa</em> di tab SVM halaman{" "}
+              <em>Hantar &amp; Jana RPH</em> untuk mengisi semua hari/subjek,
+              menjana 1 fail PDF gabungan, dan memuat naik ke Google Drive yang
+              sama seperti DVM.
             </p>
           </div>
         </div>
