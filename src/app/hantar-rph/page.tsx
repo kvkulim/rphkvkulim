@@ -81,29 +81,22 @@ export default function HantarRphPage() {
   );
 
   // DVM BKT-03-03a Form State
-  const [programme, setProgramme] = useState("DIPLOMA PENGURUSAN PERNIAGAAN");
-  const [course, setCourse] = useState("PRINSIP PERAKAUNAN");
+  const [programme, setProgramme] = useState(DVM_PROGRAMMES[0]);
+  const [course, setCourse] = useState("");
   const [semester, setSemester] = useState("1");
-  const [code, setCode] = useState("UBF1153");
+  const [code, setCode] = useState("");
   const [tahun, setTahun] = useState("2026");
-  const [credit, setCredit] = useState("3");
+  const [credit, setCredit] = useState("");
   const [week, setWeek] = useState("M1");
-  const [courseContent, setCourseContent] = useState(
-    "1. PENGENALAN KEPADA PERAKAUNAN (C1)\n1.1 Definisi Perakaunan\n   1.1.1 Definisi dan tujuan perakaunan\n   1.1.2 Pengguna Maklumat Perakaunan\n   1.1.3 Bidang Perakaunan dan Badan Perakaunan di Malaysia\n1.2 Konsep dan asas perakaunan\n1.3 Kitaran perakaunan"
-  );
-  const [practicalWork, setPracticalWork] = useState(
-    "1. Prepare resource documents\n2. Search examples of resource documents online"
-  );
-  const [f2fLectures, setF2fLectures] = useState("2");
+  const [courseContent, setCourseContent] = useState("");
+  const [f2fLectures, setF2fLectures] = useState("");
   const [f2fPractical, setF2fPractical] = useState("");
-  const [f2fTutorial, setF2fTutorial] = useState("1");
+  const [f2fTutorial, setF2fTutorial] = useState("");
   const [f2fAssessment, setF2fAssessment] = useState("");
   const [nonF2fAssignment, setNonF2fAssignment] = useState("");
-  const [nonF2fSelfLearning, setNonF2fSelfLearning] = useState("5");
+  const [nonF2fSelfLearning, setNonF2fSelfLearning] = useState("");
   const [nonF2fTestPrep, setNonF2fTestPrep] = useState("");
-  const [reflection, setReflection] = useState(
-    "Kira-kira 22/25 orang pelajar dapat menerangkan konsep, asas dan kitaran perakaunan melalui pertanyaan lisan dengan baik. Selebihnya akan dibimbing di kelas akan datang."
-  );
+  const [reflection, setReflection] = useState("");
   const [statusChecks, setStatusChecks] = useState({
     mesyuaratKursus: false,
     programKolej: false,
@@ -203,7 +196,6 @@ export default function HantarRphPage() {
       credit,
       week,
       courseContent,
-      practicalWork,
       f2fLectures,
       f2fPractical,
       f2fTutorial,
@@ -443,6 +435,7 @@ export default function HantarRphPage() {
                   required
                   value={course}
                   onChange={(e) => setCourse(e.target.value)}
+                  placeholder="Nama kursus..."
                   className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
                 />
               </div>
@@ -455,6 +448,7 @@ export default function HantarRphPage() {
                   required
                   value={code}
                   onChange={(e) => setCode(e.target.value)}
+                  placeholder="Kod kursus..."
                   className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm uppercase"
                 />
               </div>
@@ -495,30 +489,18 @@ export default function HantarRphPage() {
               </div>
             </div>
 
-            {/* Course Content & Practical */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-              <div>
-                <label className="block text-xs font-bold text-slate-600 mb-1">
-                  Course Content (Topik &amp; Subtopik)
-                </label>
-                <textarea
-                  rows={6}
-                  value={courseContent}
-                  onChange={(e) => setCourseContent(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
-                />
-              </div>
-              <div>
-                <label className="block text-xs font-bold text-slate-600 mb-1">
-                  Topics of Practical Work
-                </label>
-                <textarea
-                  rows={6}
-                  value={practicalWork}
-                  onChange={(e) => setPracticalWork(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
-                />
-              </div>
+            {/* Course Content */}
+            <div>
+              <label className="block text-xs font-bold text-slate-600 mb-1">
+                Course Content (Topik &amp; Subtopik)
+              </label>
+              <textarea
+                rows={6}
+                value={courseContent}
+                onChange={(e) => setCourseContent(e.target.value)}
+                placeholder="Masukkan topik, subtopik dan kandungan kursus..."
+                className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
+              />
             </div>
 
             {/* F2F & Non-F2F Hours */}
