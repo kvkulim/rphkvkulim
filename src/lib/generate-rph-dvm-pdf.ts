@@ -9,7 +9,6 @@ export interface DvmLessonPlanInput {
   credit: string;
   week: string;
   courseContent: string;
-  practicalWork: string;
   f2fLectures: string;
   f2fPractical: string;
   f2fTutorial: string;
@@ -190,7 +189,7 @@ export function generateRphDvmPdf(data: DvmLessonPlanInput): void {
   doc.setFontSize(10);
   doc.text(data.week, xWeek + colWeek / 2, bodyTop + 8, { align: "center" });
 
-  // Course Content & Practical Work
+  // Course Content
   doc.setFont("helvetica", "normal");
   doc.setFontSize(8);
   const contentLines = doc.splitTextToSize(
@@ -198,18 +197,6 @@ export function generateRphDvmPdf(data: DvmLessonPlanInput): void {
     colContent - 5
   );
   doc.text(contentLines, xContent + 2.5, bodyTop + 6);
-
-  if (data.practicalWork.trim()) {
-    const practicalStartY = Math.min(
-      bodyTop + 12 + contentLines.length * 4,
-      bodyTop + bodyH - 25
-    );
-    doc.setFont("helvetica", "bold");
-    doc.text("Topics of Practical Work:", xContent + 2.5, practicalStartY);
-    doc.setFont("helvetica", "normal");
-    const pLines = doc.splitTextToSize(data.practicalWork, colContent - 5);
-    doc.text(pLines, xContent + 2.5, practicalStartY + 4.5);
-  }
 
   // Interaction Hours
   doc.setFontSize(8.5);
