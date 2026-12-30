@@ -40,7 +40,7 @@ export default function PanduanPage() {
               : "bg-white border border-slate-200 text-slate-700"
           }`}
         >
-          Panduan RPH DVM (BKT-03-03a)
+          Panduan RPH DVM
         </button>
         <button
           type="button"
@@ -60,7 +60,7 @@ export default function PanduanPage() {
           <div className="flex items-center gap-3 border-b border-slate-200 pb-4">
             <FileSpreadsheet className="w-6 h-6 text-indigo-700" />
             <h2 className="text-xl font-extrabold text-kv-navy">
-              Tatacara Penyediaan RPH DVM (Lesson Plan BKT-03-03a)
+              Tatacara Penyediaan RPH DVM
             </h2>
           </div>
 
@@ -86,8 +86,8 @@ export default function PanduanPage() {
             <li>
               <strong>Jana &amp; Eksport Fail PDF:</strong> Gunakan menu{" "}
               <strong>Hantar &amp; Jana RPH</strong> di portal ini (atau sistem
-              Apps Script sedia ada) untuk mengeksport fail PDF berformat{" "}
-              <code>BKT-03-03a</code>.
+              Apps Script sedia ada) untuk mengeksport fail PDF{" "}
+              <strong>RPH DVM</strong>.
             </li>
             <li>
               <strong>Muat Naik ke Google Drive KV Kulim:</strong> Namakan fail
