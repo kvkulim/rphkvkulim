@@ -227,7 +227,7 @@ export default function HantarRphPage() {
     });
 
     setNotif(
-      `PDF BKT-03-03a berjaya dijana & dimuat turun! Rekod penghantaran telah dihantar ke senarai semakan Penyelia PP1 (${penyelia}). Sila muat naik fail PDF tersebut ke Google Drive KV Kulim.`
+      `PDF RPH DVM berjaya dijana & dimuat turun! Rekod penghantaran telah dihantar ke senarai semakan Penyelia PP1 (${penyelia}). Sila muat naik fail PDF tersebut ke Google Drive KV Kulim.`
     );
   };
 
@@ -284,7 +284,7 @@ export default function HantarRphPage() {
               : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50"
           }`}
         >
-          Aliran DVM (BKT-03-03a &amp; Google Drive PDF)
+          Aliran DVM (RPH DVM &amp; Google Drive PDF)
         </button>
         <button
           type="button"
@@ -353,7 +353,7 @@ export default function HantarRphPage() {
                   Folder Muat Naik PDF RPH DVM (Google Drive KV Kulim)
                 </p>
                 <p className="text-indigo-800 mt-0.5">
-                  Lengkapkan borang Lesson Plan BKT-03-03a di bawah untuk menjana fail PDF, kemudian muat naik PDF tersebut ke folder Google Drive rasmi.
+                  Lengkapkan borang RPH DVM di bawah untuk menjana fail PDF, kemudian muat naik PDF tersebut ke folder Google Drive rasmi.
                 </p>
               </div>
             </div>
@@ -380,14 +380,14 @@ export default function HantarRphPage() {
               <div>
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700">
                   <Sparkles className="w-4 h-4" />
-                  PENJANA PDF RASMI BKT-03-03a (LANDSCAPE A4)
+                  PENJANA PDF RASMI RPH DVM (LANDSCAPE A4)
                 </div>
                 <h2 className="text-xl font-extrabold text-kv-navy mt-1">
                   Borang Lesson Plan (RPH DVM)
                 </h2>
               </div>
               <span className="hidden sm:inline-block text-xs font-mono bg-slate-100 px-2.5 py-1 rounded-lg text-slate-600">
-                BKT-03-03a
+                RPH DVM
               </span>
             </div>
 
@@ -664,7 +664,7 @@ export default function HantarRphPage() {
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white font-bold text-sm shadow-md transition-colors"
               >
                 <FileDown className="w-4 h-4" />
-                Jana &amp; Muat Turun PDF (BKT-03-03a)
+                Jana &amp; Muat Turun PDF (RPH DVM)
               </button>
             </div>
           </form>
