@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Portal RPH Kolej Vokasional Kulim | SVM & DVM",
   description:
-    "Portal Rasmi Rancangan Pengajaran Harian (RPH) Kolej Vokasional Kulim — Aliran SVM (DELIMa) dan Aliran DVM (BKT-03-03a).",
+    "Portal Rasmi Rancangan Pengajaran Harian (RPH) Kolej Vokasional Kulim — Aliran SVM (DELIMa) dan Aliran DVM.",
 };
 
 export default function RootLayout({

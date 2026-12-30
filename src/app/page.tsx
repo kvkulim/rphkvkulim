@@ -34,7 +34,7 @@ export default function HomePage() {
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed mb-8">
               Platform bersepadu bertaraf IPT &amp; TVET untuk pengurusan,
               penghantaran mingguan, penjanaan PDF{" "}
-              <span className="font-semibold text-amber-300">BKT-03-03a</span>,
+              <span className="font-semibold text-amber-300">RPH DVM</span>,
               dan semakan Penyelia (PP1) bagi aliran{" "}
               <span className="font-semibold text-white">SVM</span> dan{" "}
               <span className="font-semibold text-white">DVM</span>.
@@ -91,7 +91,7 @@ export default function HomePage() {
                 SVM &amp; DVM
               </div>
               <div className="text-[11px] text-emerald-300 mt-1">
-                DELIMa + BKT-03-03a
+                DELIMa + RPH DVM
               </div>
             </div>
             <div className="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4">
@@ -164,7 +164,7 @@ export default function HomePage() {
                   ALIRAN 2 • DIPLOMA VOKASIONAL MALAYSIA
                 </span>
                 <h2 className="text-xl font-extrabold text-kv-navy">
-                  RPH DVM (BKT-03-03a &amp; Google Drive)
+                  RPH DVM (PDF &amp; Google Drive)
                 </h2>
               </div>
               <div className="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0">
@@ -172,8 +172,8 @@ export default function HomePage() {
               </div>
             </div>
             <p className="text-sm text-slate-600 leading-relaxed mb-5">
-              Pensyarah Diploma Vokasional Malaysia (DVM) mengisi Lesson Plan{" "}
-              <strong className="text-slate-800">BKT-03-03a</strong>, menjana
+              Pensyarah Diploma Vokasional Malaysia (DVM) mengisi borang{" "}
+              <strong className="text-slate-800">RPH DVM</strong>, menjana
               fail PDF, dan memuat naik fail PDF RPH mingguan ke folder rasmi{" "}
               <strong className="text-slate-800">Google Drive KV Kulim</strong>.
             </p>
@@ -183,7 +183,7 @@ export default function HomePage() {
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white text-sm font-semibold transition-colors"
               >
                 <FileText className="w-4 h-4" />
-                Jana PDF BKT-03-03a
+                Jana PDF RPH DVM
               </Link>
               <a
                 href={PORTAL_LINKS.dvmDriveFolder}
@@ -280,7 +280,7 @@ export default function HomePage() {
               Panduan &amp; Takwim Penghantaran
             </h3>
             <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-              Tatacara lengkap mengisi RPH SVM (DELIMa) dan RPH DVM (BKT-03-03a),
+              Tatacara lengkap mengisi RPH SVM (DELIMa) dan RPH DVM,
               format penamaan fail PDF, serta jadual semakan mingguan.
             </p>
             <span className="inline-flex items-center gap-1 text-sm font-semibold text-kv-blue mt-4">
